@@ -1,0 +1,39 @@
+{
+  "ds": {
+    "polygons": 339,
+    "without_package_id": 0,
+    "package_ds_without_polygon": []
+  },
+  "districts": 25,
+  "provinces": 9,
+  "gn": {
+    "polygons": 14044,
+    "match": {
+      "name_in_ds": 13822,
+      "unmatched": 185,
+      "ambiguous": 37
+    },
+    "package_gns": 14043,
+    "package_gns_with_polygon": 13822
+  },
+  "councils": {
+    "polygons": 337,
+    "of": 341,
+    "complete": 254,
+    "shared_gn_polygons": 132
+  },
+  "gn2019_vs_ds2022": {
+    "gn_polygons": 13963,
+    "over_5pct_outside_ds": 3329,
+    "over_25pct_outside_ds": 558,
+    "median_share_outside": 0.0
+  },
+  "file_bytes": {
+    "districts.geojson": 735755,
+    "ds-divisions.geojson": 2659952,
+    "gn-divisions-2019-standin.geojson": 10102757,
+    "gn-shared-between-councils.geojson": 85651,
+    "local-authorities-provisional.geojson": 1128825,
+    "provinces.geojson": 524610
+  }
+}
