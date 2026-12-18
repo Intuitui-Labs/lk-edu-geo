@@ -24,8 +24,10 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
       - run: pnpm run check-types
-      - run: pnpm run test:coverage
+      # Build before test so test/dist-artifact.test.ts, which the full test run
+      # includes, has a real artifact (same order as publish.yml).
       - run: pnpm run build
+      - run: pnpm run test:coverage
 
       # Guards the published ESM artifact against defects that only appear once
       # dist/ is loaded by a real Node runtime (e.g. missing JSON import
