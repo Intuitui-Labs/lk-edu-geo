@@ -1,0 +1,33 @@
+{
+  "dcs_file_sha256": "c4d40c4478b306eebaba4aba3a0bf9be30d5f589d4d05440040be14524f363e0",
+  "dcs_rows": 14008,
+  "dcs_footer_rows": 6,
+  "package_rows": 14043,
+  "package_rows_blank_name": 65,
+  "dcs_ds": 340,
+  "package_ds": 339,
+  "ds_relations": {
+    "same_code": 326,
+    "code_renumbered": 12,
+    "dcs_splits_package_ds": 2
+  },
+  "gn_relations": {
+    "same_code_same_name": 12934,
+    "same_code_spelling_differs": 471,
+    "ds_code_renumbered": 384,
+    "gn_code_changed": 164,
+    "package_only": 52,
+    "package_name_blank_matched_by_2019_polygon_name": 22,
+    "dcs_only": 17,
+    "same_code_name_differs": 10,
+    "same_code_package_name_blank": 6
+  },
+  "codes_naming_different_gn": 56,
+  "councils": 341,
+  "councils_by_type": {
+    "PS": 276,
+    "UC": 36,
+    "MC": 29
+  },
+  "gn_with_more_than_one_council": 134
+}

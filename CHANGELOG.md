@@ -10,6 +10,26 @@ tags: [packages, lk-edu-geo]
 
 # @intuitui-labs/lk-edu-geo
 
+## Unreleased
+
+### Minor Changes
+
+- feat(data): reconcile the 14,043 GN divisions with the DCS GN list as at
+  19 March 2024. GNs gain `dcs_code`, `dcs_match`, `name_dcs` (where the
+  spelling differs), `gn_code` (GN number) and `local_authority_ids`; DS
+  divisions gain `dcs_codes`. 28 blank GN names are filled from the DCS list.
+  Report: `docs/dcs-2024-reconciliation.md`; crosswalks in `data/reconciliation/`.
+- feat(data): add `localAuthorities` (341 councils) and
+  `metadata.total_local_authorities`, `metadata.dcs_gn_list`.
+- feat: add `getLocalAuthorities`, `getLocalAuthorityById`,
+  `getLocalAuthoritiesByGNDivision`, `getGNDivisionsByLocalAuthority` and
+  `getGNDivisionByDcsCode`; `searchGNDivisions` also matches `name_dcs`.
+- feat(boundaries): add province, district, DS, GN (2019 stand-in) and
+  provisional council boundary layers under `boundaries/`, outside the npm
+  package.
+- The bundled dataset grows from 12.4 MB to 14.7 MB. SQL seeds in
+  `data/seeds/` are not regenerated.
+
 ## 1.0.2
 
 ### Patch Changes

@@ -1,0 +1,341 @@
+dcs_ds_code,dcs_ds_name,pkg_ds_code,pkg_ds_name,name_similarity,n_gn_dcs,relation
+LK1103,Colombo,LK1103,Colombo,1.0,35,same_code
+LK1106,Kolonnawa,LK1106,Kolonnawa,1.0,46,same_code
+LK1109,Kaduwela,LK1109,Kaduwela,1.0,57,same_code
+LK1112,Homagama,LK1112,Homagama,1.0,81,same_code
+LK1115,Seethawaka,LK1115,Seethawaka,1.0,68,same_code
+LK1118,Padukka,LK1118,Padukka,1.0,46,same_code
+LK1121,Maharagama,LK1121,Maharagama,1.0,41,same_code
+LK1124,Sri Jayawardanapura Kotte,LK1124,Sri Jayawardanapura Kotte,1.0,20,same_code
+LK1127,Thimbirigasyaya,LK1127,Thimbirigasyaya,1.0,20,same_code
+LK1130,Dehiwala,LK1130,Dehiwala,1.0,15,same_code
+LK1131,Ratmalana,LK1131,Ratmalana,1.0,13,same_code
+LK1133,Moratuwa,LK1133,Moratuwa,1.0,42,same_code
+LK1136,Kesbewa,LK1136,Kesbewa,1.0,73,same_code
+LK1203,Negombo,LK1203,Negombo,1.0,39,same_code
+LK1206,Katana,LK1206,Katana,1.0,79,same_code
+LK1209,Divulapitiya,LK1209,Divulapitiya,1.0,123,same_code
+LK1212,Mirigama,LK1212,Mirigama,1.0,149,same_code
+LK1215,Minuwangoda,LK1215,Minuwangoda,1.0,121,same_code
+LK1218,Wattala,LK1218,Wattala,1.0,46,same_code
+LK1221,Ja-Ela,LK1221,Ja Ela,1.0,57,same_code
+LK1224,Gampaha,LK1224,Gampaha,1.0,101,same_code
+LK1227,Attanagalla,LK1227,Attanagalla,1.0,151,same_code
+LK1230,Dompe,LK1230,Dompe,1.0,133,same_code
+LK1233,Mahara,LK1233,Mahara,1.0,92,same_code
+LK1236,Kelaniya,LK1236,Kelaniya,1.0,37,same_code
+LK1239,Biyagama,LK1239,Biyagama,1.0,49,same_code
+LK1303,Panadura,LK1303,Panadura,1.0,72,same_code
+LK1306,Bandaragama,LK1306,Bandaragama,1.0,59,same_code
+LK1309,Horana,LK1309,Horana,1.0,61,same_code
+LK1310,Ingiriya,LK1310,Ingiriya,1.0,31,same_code
+LK1312,Bulathsinhala,LK1312,Bulathsinhala,1.0,54,same_code
+LK1315,Madurawala,LK1315,Madurawala,1.0,33,same_code
+LK1318,Millaniya,LK1318,Millaniya,1.0,44,same_code
+LK1321,Kalutara,LK1321,Kalutara,1.0,87,same_code
+LK1324,Beruwala,LK1324,Beruwala,1.0,82,same_code
+LK1327,Dodangoda,LK1327,Dodangoda,1.0,45,same_code
+LK1330,Mathugama,LK1330,Matugama,0.94,57,same_code
+LK1333,Agalawatta,LK1333,Agalawatta,1.0,34,same_code
+LK1336,Palindanuwara,LK1336,Palindanuwara,1.0,43,same_code
+LK1339,Walallavita,LK1339,Walallawita,0.91,60,same_code
+LK2103,Thumpane,LK2103,Tumpane,0.93,67,same_code
+LK2106,Pujapitiya,LK2106,Poojapitiya,0.86,67,same_code
+LK2109,Akurana,LK2109,Akurana,1.0,35,same_code
+LK2112,Pathadumbara,LK2112,Pathadumbara,1.0,52,same_code
+LK2115,Panvila,LK2115,Panvila,1.0,14,same_code
+LK2118,Udadumbara,LK2118,Ududumbara,0.9,63,same_code
+LK2121,Minipe,LK2121,Minipe,1.0,48,same_code
+LK2124,Medadumbara,LK2124,Medadumbara,1.0,93,same_code
+LK2127,Kundasale,LK2127,Kundasale,1.0,80,same_code
+LK2130,Kandy Four Gravets & Gangawata Korale,LK2130,Gangawata Korale,0.65,64,same_code
+LK2133,Harispattuwa,LK2133,Harispattuwa,1.0,84,same_code
+LK2134,Hatharaliyadda,LK2134,Hatharaliyadda,1.0,57,same_code
+LK2136,Yatinuwara,LK2136,Yatinuwara,1.0,95,same_code
+LK2139,Udunuwara,LK2139,Udunuwara,1.0,124,same_code
+LK2142,Doluwa,LK2142,Doluwa,1.0,33,same_code
+LK2145,Pathahewaheta,LK2145,Pathahewaheta,1.0,73,same_code
+LK2148,Deltota,LK2148,Deltota,1.0,29,same_code
+LK2151,Udapalatha,LK2151,Udapalatha,1.0,49,same_code
+LK2154,Ganga Ihala Korale,LK2154,Ganga Ihala Korale,1.0,31,same_code
+LK2157,Pasbage Korale,LK2157,Pasbagekorale,1.0,29,same_code
+LK2203,Galewela,LK2203,Galewela,1.0,59,same_code
+LK2206,Dambulla,LK2206,Dambulla,1.0,59,same_code
+LK2209,Naula,LK2209,Naula,1.0,47,same_code
+LK2212,Pallepola,LK2212,Pallepola,1.0,44,same_code
+LK2215,Yatawatta,LK2215,Yatawatta,1.0,56,same_code
+LK2218,Matale,LK2218,Matale,1.0,52,same_code
+LK2221,Ambanganga Korale,LK2221,Ambanganga,0.77,20,same_code
+LK2224,Laggala-Pallegama,LK2224,Laggala,0.61,29,same_code
+LK2227,Wilgamuwa,LK2227,Wilgamuwa,1.0,39,same_code
+LK2230,Rattota,LK2230,Rattota,1.0,54,same_code
+LK2233,Ukuwela,LK2233,Ukuwela,1.0,73,same_code
+LK2302,Kothmale West,LK2321,Kothmale West,1.0,49,code_renumbered
+LK2303,Kothmale East,LK2303,Kothmale East,1.0,47,same_code
+LK2306,Hanguranketha,LK2306,Hanguranketa,0.96,79,same_code
+LK2307,Mathurata,LK2318,Mathurata,1.0,52,code_renumbered
+LK2309,Walapane,LK2324,Walapane,1.0,62,code_renumbered
+LK2310,Nildandahinna,LK2309,Nildandahinna,1.0,63,code_renumbered
+LK2312,Nuwara Eliya,LK2312,Nuwara Eliya,1.0,38,same_code
+LK2313,Thalawakelle,LK2327,Thalawakele,0.96,34,code_renumbered
+LK2314,Norwood,LK2330,Norwood,1.0,35,code_renumbered
+LK2315,Ambagamuwa Koralaya,LK2315,Ambagamuwa Korale,0.88,32,same_code
+LK3103,Bentota,LK3103,Bentota,1.0,51,same_code
+LK3106,Balapitiya,LK3106,Balapitiya,1.0,51,same_code
+LK3109,Karandeniya,LK3109,Karandeniya,1.0,40,same_code
+LK3112,Elpitiya,LK3112,Elpitiya,1.0,51,same_code
+LK3115,Niyagama,LK3115,Niyagama,1.0,34,same_code
+LK3118,Thawalama,LK3118,Thawalama,1.0,36,same_code
+LK3121,Neluwa,LK3121,Neluwa,1.0,34,same_code
+LK3124,Nagoda,LK3124,Nagoda,1.0,53,same_code
+LK3127,Baddegama,LK3127,Baddegama,1.0,48,same_code
+LK3128,Wanduramba,LK3157,Wanduramba,1.0,22,code_renumbered
+LK3130,Welivitiya-Divithura,LK3130,Welivitiya-Divitura,0.97,20,same_code
+LK3133,Ambalangoda,LK3133,Ambalangoda,1.0,36,same_code
+LK3134,Gonapeenuwala,LK3134,Gonapinuwala,0.88,19,same_code
+LK3135,Madampagama,LK3160,Madampagama,1.0,38,code_renumbered
+LK3136,Hikkaduwa,LK3136,Hikkaduwa,1.0,27,same_code
+LK3137,Rathgama,LK3163,Rathgama,1.0,32,code_renumbered
+LK3139,Galle Four Gravets,LK3139,Galle 4 Gravets,0.83,50,same_code
+LK3142,Bope-Poddala,LK3142,Bope-Poddala,1.0,44,same_code
+LK3145,Akmeemana,LK3145,Akmeemana,1.0,63,same_code
+LK3148,Yakkalamulla,LK3148,Yakkalamulla,1.0,44,same_code
+LK3151,Imaduwa,LK3151,Imaduwa,1.0,43,same_code
+LK3154,Habaraduwa,LK3154,Habaraduwa,1.0,59,same_code
+LK3203,Pitabeddara,LK3203,Pitabaddara,0.91,40,same_code
+LK3206,Kotapola,LK3206,Kotapola,1.0,37,same_code
+LK3209,Pasgoda,LK3209,Pasgoda,1.0,43,same_code
+LK3212,Mulatiyana,LK3212,Mulatiyana,1.0,48,same_code
+LK3215,Athuraliya,LK3215,Athuraliya,1.0,28,same_code
+LK3218,Akuressa,LK3218,Akuressa,1.0,46,same_code
+LK3221,Welipitiya,LK3221,Welipitiya,1.0,38,same_code
+LK3224,Malimbada,LK3224,Malimbada,1.0,29,same_code
+LK3227,Kamburupitiya,LK3227,Kaburupitiya,0.96,39,same_code
+LK3230,Hakmana,LK3230,Hakmana,1.0,34,same_code
+LK3233,Kirinda Puhulwella,LK3233,Kirinda Puhulwella,1.0,25,same_code
+LK3236,Thihagoda,LK3236,Thihagoda,1.0,40,same_code
+LK3239,Weligama,LK3239,Weligama,1.0,48,same_code
+LK3242,Matara Four Gravets,LK3242,Matara Four Gravets,1.0,66,same_code
+LK3245,Devinuwara,LK3245,Devinuwara,1.0,41,same_code
+LK3248,Dickwella,LK3248,Dikwella,0.94,48,same_code
+LK3303,Sooriyawewa,LK3303,Sooriyawewa,1.0,21,same_code
+LK3306,Lunugamvehera,LK3306,Lunugamwehera,0.92,36,same_code
+LK3309,Thissamaharama,LK3309,Thissamaharama,1.0,44,same_code
+LK3312,Hambantota,LK3312,Hambantota,1.0,30,same_code
+LK3315,Ambalantota,LK3315,Ambalantota,1.0,55,same_code
+LK3318,Angunakolapelessa,LK3318,Angunakolapelessa,1.0,51,same_code
+LK3321,Weeraketiya,LK3321,Weeraketiya,1.0,60,same_code
+LK3324,Katuwana,LK3324,Katuwana,1.0,56,same_code
+LK3325,Walasmulla,LK3325,Walasmulla,1.0,53,same_code
+LK3327,Okewela,LK3327,Okewela,1.0,27,same_code
+LK3330,Beliatta,LK3330,Beliatta,1.0,71,same_code
+LK3333,Tangalle,LK3333,Tangalle,1.0,72,same_code
+LK4103,Island North (Kayts),LK4103,Islands North (Kayts),0.97,15,same_code
+LK4104,Karainagar,LK4104,Karainagar,1.0,9,same_code
+LK4106,Valikamam West (Chankanai),LK4106,Valikamam West (Chankanai),1.0,25,same_code
+LK4109,Valikamam South-West (Sandilipay),LK4109,Valikamam South West (Sandilipay),1.0,28,same_code
+LK4112,Valikamam North (Tellipallai),LK4112,Valikamam North (Thllippalai),0.92,45,same_code
+LK4115,Valikamam South (Uduvil),LK4115,Valikamam South (Uduvil),1.0,30,same_code
+LK4118,Valikamam East (Kopay),LK4118,Valikamam East (Kopay),1.0,31,same_code
+LK4121,Vadamaradchi South-West (Karaveddy),LK4121,Vadamaradchchi South-West (Karaveddy),0.97,35,same_code
+LK4124,Vadamaradchi East,LK4124,Vadamaradchchi East,0.94,18,same_code
+LK4127,Vadamaradchi North (Point Pedro),LK4127,Vadamaradchi North (Point Pedro),1.0,35,same_code
+LK4130,Thenmaradchi (Chavakachcheri),LK4130,Thenmaradchi (Chavakachcheri),1.0,60,same_code
+LK4133,Nallur,LK4133,Nallur,1.0,40,same_code
+LK4136,Jaffna,LK4136,Jaffna,1.0,28,same_code
+LK4139,Island South (Velanai),LK4139,Islands South (Velanai),0.97,30,same_code
+LK4142,Delft,LK4142,Delft,1.0,6,same_code
+LK4203,Mannar Town,LK4203,Mannar Town,1.0,49,same_code
+LK4206,Manthai West,LK4206,Manthai West,1.0,36,same_code
+LK4209,Madhu,LK4209,Madhu,1.0,17,same_code
+LK4212,Nanattan,LK4212,Nanaddan,0.75,31,same_code
+LK4215,Musali,LK4215,Musali,1.0,20,same_code
+LK4303,Vavuniya North,LK4303,Vavuniya North,1.0,20,same_code
+LK4306,Vavuniya South,LK4306,Vavuniya South,1.0,20,same_code
+LK4309,Vavuniya,LK4309,Vavuniya,1.0,42,same_code
+LK4312,Vengalacheddikulam,LK4312,Vengalacheddikulam,1.0,20,same_code
+LK4403,Thunukkai,LK4403,Thunukkai,1.0,20,same_code
+LK4406,Manthai East,LK4406,Manthai East,1.0,15,same_code
+LK4409,Puthukkudiyiruppu,LK4409,Puthukkudiyiruppu,1.0,19,same_code
+LK4412,Oddusuddan,LK4412,Oddusuddan,1.0,27,same_code
+LK4415,Maritimepattu,LK4415,Maritimepattu,1.0,46,same_code
+LK4418,Welioya,LK4418,Welioya,1.0,9,same_code
+LK4503,Pachchilaipalli,LK4503,Pachchilaipalli,1.0,18,same_code
+LK4506,Kandavalai,LK4506,Kandavalai,1.0,16,same_code
+LK4509,Karachchi,LK4509,Karachchi,1.0,42,same_code
+LK4512,Poonakary,LK4512,Poonakary,1.0,19,same_code
+LK5103,Koralai Pattu North (Vaharai),LK5103,Koralai Pattu North,0.83,16,same_code
+LK5104,Koralai Pattu Central,LK5104,Koralai Pattu Central,1.0,9,same_code
+LK5106,Koralai Pattu West (Oddamavadi),LK5106,Koralai Pattu West,0.76,8,same_code
+LK5109,Koralai Pattu (Valachchenai),LK5109,Koralai Pattu,0.67,12,same_code
+LK5110,Koralai Pattu South (Kiran),LK5110,Koralai Pattu South,0.87,18,same_code
+LK5112,Eravur Pattu,LK5115,Eravur Pattu,1.0,39,code_renumbered
+LK5115,Eravur Town,LK5139,Eravur Town,1.0,15,code_renumbered
+LK5118,Manmunai North,LK5118,Manmunai North,1.0,48,same_code
+LK5121,Manmunai West,LK5121,Manmunai West,1.0,24,same_code
+LK5124,Kattankudy,LK5124,Kattankudy,1.0,18,same_code
+LK5127,Manmunai Pattu (Araipattai),LK5127,Manmunai Pattu,0.72,27,same_code
+LK5130,Manmunai South-West,LK5130,Manmunai South West,1.0,24,same_code
+LK5133,Porativu Pattu,LK5133,Porativu Pattu,1.0,43,same_code
+LK5136,Manmunai South & Eruvil pattu,LK5136,Manmunai South & Eruvil Pattu,1.0,45,same_code
+LK5203,Dehiattakandiya,LK5203,Dehiattakandiya,1.0,13,same_code
+LK5206,Padiyathalawa,LK5206,Padiyathalawa,1.0,20,same_code
+LK5209,Mahaoya,LK5209,Mahaoya,1.0,17,same_code
+LK5212,Uhana,LK5212,Uhana,1.0,55,same_code
+LK5215,Ampara,LK5215,Ampara,1.0,22,same_code
+LK5216,Navithanveli,LK5216,Navithanveli,1.0,20,same_code
+LK5218,Samanthurai,LK5218,Sammanthurai,0.96,51,same_code
+LK5221,Kalmunai North Sub,LK5221,Kalmunai,0.67,29,dcs_splits_package_ds
+LK5224,Kalmunai,LK5221,Kalmunai,1.0,29,dcs_splits_package_ds
+LK5225,Sainthamaruthu,LK5225,Sainthamaruthu,1.0,17,same_code
+LK5227,Karaitheevu,LK5227,Karaitivu,0.8,17,same_code
+LK5230,Ninthavur,LK5230,Nintavur,0.94,25,same_code
+LK5233,Addalachchenai,LK5233,Addalaichenai,0.89,32,same_code
+LK5234,Irakkamam,LK5234,Irakkamam,1.0,12,same_code
+LK5236,Akkaraipattu,LK5236,Akkaraipattu,1.0,28,same_code
+LK5239,Alayadiwembu,LK5239,Alayadivembu,0.92,22,same_code
+LK5242,Damana,LK5242,Damana,1.0,33,same_code
+LK5245,Thirukkovil,LK5245,Tirukkovil,0.95,22,same_code
+LK5248,Pothuvil,LK5248,Pottuvil,0.88,27,same_code
+LK5251,Lahugala,LK5251,Lahugala,1.0,12,same_code
+LK5303,Padavi Sri Pura,LK5303,Padavi Sri Pura,1.0,10,same_code
+LK5306,Kuchchaveli,LK5306,Kuchchaweli,0.91,24,same_code
+LK5309,Gomarankadawala,LK5309,Gomarankadawala,1.0,10,same_code
+LK5312,Morawewa,LK5312,Morawewa,1.0,10,same_code
+LK5315,Trincomalee Town and Gravets,LK5315,Town & Gravets,0.61,42,same_code
+LK5318,Thambalagamuwa,LK5318,Thambalagamuwa,1.0,12,same_code
+LK5321,Kanthale,LK5321,Kantale,0.93,23,same_code
+LK5324,Kinniya,LK5324,Kinniya,1.0,31,same_code
+LK5327,Muttur,LK5327,Muthur,0.83,42,same_code
+LK5330,Seruvila,LK5330,Seruvila,1.0,16,same_code
+LK5333,Verugal (Eachchilampattu),LK5333,Verugal,0.48,10,same_code
+LK6103,Giribawa,LK6103,Giribawa,1.0,35,same_code
+LK6106,Galgamuwa,LK6106,Galgamuwa,1.0,62,same_code
+LK6109,Ehetuwewa,LK6109,Ehetuwewa,1.0,35,same_code
+LK6112,Ambanpola,LK6112,Ambanpola,1.0,28,same_code
+LK6115,Kotavehera,LK6115,Kotawehera,0.9,31,same_code
+LK6118,Rasnayakapura,LK6118,Rasnayakapura,1.0,28,same_code
+LK6121,Nikaweratiya,LK6121,Nikaweratiya,1.0,42,same_code
+LK6124,Maho,LK6124,Maho,1.0,68,same_code
+LK6127,Polpithigama,LK6127,Polpitigama,0.96,82,same_code
+LK6130,Ibbagamuwa,LK6130,Ibbagamuwa,1.0,74,same_code
+LK6133,Ganewatta,LK6133,Ganewatta,1.0,42,same_code
+LK6136,Wariyapola,LK6136,Wariyapola,1.0,56,same_code
+LK6139,Kobeigane,LK6139,Kobeigane,1.0,35,same_code
+LK6142,Bingiriya,LK6142,Bingiriya,1.0,52,same_code
+LK6145,Panduwasnuwara West,LK6145,Panduwasnuwara West,1.0,67,same_code
+LK6148,Panduwasnuwara East,LK6148,Panduwasnuwara East,1.0,36,same_code
+LK6149,Bamunakotuwa,LK6149,Bamunakotuwa,1.0,36,same_code
+LK6151,Maspotha,LK6151,Maspotha,1.0,33,same_code
+LK6154,Kurunegala,LK6154,Kurunegala,1.0,54,same_code
+LK6157,Mallawapitiya,LK6157,Mallawapitiya,1.0,45,same_code
+LK6160,Mawathagama,LK6160,Mawathagama,1.0,71,same_code
+LK6163,Rideegama,LK6163,Rideegama,1.0,113,same_code
+LK6166,Weerambugedara,LK6166,Weerabugedara,0.96,38,same_code
+LK6169,Kuliyapitiya East,LK6169,Kuliyapitiya East,1.0,45,same_code
+LK6172,Kuliyapitiya West,LK6172,Kuliyapitiya West,1.0,68,same_code
+LK6175,Udubaddawa,LK6175,Udubaddawa,1.0,43,same_code
+LK6178,Pannala,LK6178,Pannala,1.0,87,same_code
+LK6181,Narammala,LK6181,Narammala,1.0,54,same_code
+LK6184,Alawwa,LK6184,Alawwa,1.0,66,same_code
+LK6187,Polgahawela,LK6187,Polgahawela,1.0,84,same_code
+LK6203,Kalpitiya,LK6203,Kalpitiya,1.0,31,same_code
+LK6206,Vanathawilluwa,LK6206,Vanathavilluwa,0.93,17,same_code
+LK6209,Karuwalagaswewa,LK6209,Karuwalagaswewa,1.0,26,same_code
+LK6212,Nawagattegama,LK6212,Nawagattegama,1.0,19,same_code
+LK6215,Puttalam,LK6215,Puttalam,1.0,22,same_code
+LK6218,Mundel,LK6218,Mundel,1.0,31,same_code
+LK6221,Mahakumbukkadawala,LK6221,Mahakumbukkadawala,1.0,25,same_code
+LK6224,Anamaduwa,LK6224,Anamaduwa,1.0,35,same_code
+LK6227,Pallama,LK6227,Pallama,1.0,18,same_code
+LK6230,Arachchikattuwa,LK6230,Arachchikattuwa,1.0,33,same_code
+LK6233,Chilaw,LK6233,Chilaw,1.0,49,same_code
+LK6236,Madampe,LK6236,Madampe,1.0,49,same_code
+LK6239,Mahawewa,LK6239,Mahawewa,1.0,47,same_code
+LK6242,Nattandiya,LK6242,Nattandiya,1.0,47,same_code
+LK6245,Wennappuwa,LK6245,Wennappuwa,1.0,52,same_code
+LK6248,Dankotuwa,LK6248,Dankotuwa,1.0,47,same_code
+LK7103,Padaviya,LK7103,Padaviya,1.0,15,same_code
+LK7106,Kebithigollewa,LK7106,Kebithigollewa,1.0,26,same_code
+LK7109,Medawachchiya,LK7109,Medawachchiya,1.0,37,same_code
+LK7112,Mahawilachchiya,LK7112,Mahawilachchiya,1.0,17,same_code
+LK7115,Nuwaragam Palatha Central,LK7115,Nuwaragam Palatha Central,1.0,40,same_code
+LK7118,Rambewa,LK7118,Rambewa,1.0,38,same_code
+LK7121,Kahatagasdigiliya,LK7121,Kahatagasdigiliya,1.0,40,same_code
+LK7124,Horowpothana,LK7124,Horowpathana,0.92,38,same_code
+LK7127,Galenbindunuwewa,LK7127,Galenbidunuwewa,0.97,41,same_code
+LK7130,Mihinthale,LK7130,Mihinthale,1.0,25,same_code
+LK7133,Nuwaragam Palatha East,LK7133,Nuwaragam Palatha East,1.0,29,same_code
+LK7136,Nachchaduwa,LK7136,Nachchaduwa,1.0,19,same_code
+LK7139,Nochchiyagama,LK7139,Nochchiyagama,1.0,36,same_code
+LK7142,Rajanganaya,LK7142,Rajanganaya,1.0,21,same_code
+LK7145,Thambuttegama,LK7145,Thambuththegama,0.93,26,same_code
+LK7148,Thalawa,LK7148,Thalawa,1.0,39,same_code
+LK7151,Thirappane,LK7151,Thirappane,1.0,41,same_code
+LK7154,Kekirawa,LK7154,Kekirawa,1.0,53,same_code
+LK7157,Palugaswewa,LK7157,Palugaswewa,1.0,16,same_code
+LK7160,Ipalogama,LK7160,Ipalogama,1.0,32,same_code
+LK7163,Galnewa,LK7163,Galnewa,1.0,30,same_code
+LK7166,Palagala,LK7166,Palagala,1.0,35,same_code
+LK7203,Hingurakgoda,LK7203,Higurakgoda,0.96,53,same_code
+LK7206,Medirigiriya,LK7206,Medirigiriya,1.0,45,same_code
+LK7209,Lankapura,LK7209,Lankapura,1.0,28,same_code
+LK7210,Welikanda,LK7210,Welikanda,1.0,30,same_code
+LK7212,Dimbulagala,LK7212,Dimbulagala,1.0,56,same_code
+LK7215,Thamankaduwa,LK7215,Thamankaduwa,1.0,55,same_code
+LK7218,Elahera,LK7218,Elahera,1.0,28,same_code
+LK8103,Mahiyanganaya,LK8103,Mahiyanganaya,1.0,35,same_code
+LK8106,Rideemaliyadda,LK8106,Rideemaliyadda,1.0,42,same_code
+LK8109,Meegahakivula,LK8109,Meegahakiula,0.96,20,same_code
+LK8112,Kandaketiya,LK8112,Kandeketiya,0.91,26,same_code
+LK8115,Soranathota,LK8115,Soranathota,1.0,25,same_code
+LK8118,Passara,LK8118,Passara,1.0,41,same_code
+LK8119,Lunugala,LK8119,Lunugala,1.0,28,same_code
+LK8121,Badulla,LK8121,Badulla,1.0,29,same_code
+LK8124,Hali-Ela,LK8124,Hali-Ela,1.0,57,same_code
+LK8127,Uva Paranagama,LK8127,Uvaparanagama,1.0,68,same_code
+LK8130,Welimada,LK8130,Welimada,1.0,64,same_code
+LK8133,Bandarawela,LK8133,Bandarawela,1.0,35,same_code
+LK8136,Ella,LK8136,Ella,1.0,32,same_code
+LK8139,Haputale,LK8139,Haputale,1.0,26,same_code
+LK8142,Haldummulla,LK8142,Haldummulla,1.0,39,same_code
+LK8203,Bibile,LK8203,Bibile,1.0,40,same_code
+LK8206,Madulla,LK8206,Madulla,1.0,38,same_code
+LK8209,Medagama,LK8209,Medagama,1.0,35,same_code
+LK8212,Siyambalanduwa,LK8212,Siyambalanduwa,1.0,48,same_code
+LK8215,Moneragala,LK8215,Monaragala,0.9,26,same_code
+LK8218,Badalkumbura,LK8218,Badalkumbura,1.0,41,same_code
+LK8221,Wellawaya,LK8221,Wellawaya,1.0,29,same_code
+LK8224,Buttala,LK8224,Buttala,1.0,29,same_code
+LK8227,Katharagama,LK8227,Katharagama,1.0,5,same_code
+LK8230,Thanamalvila,LK8230,Thanamalwila,0.92,14,same_code
+LK8233,Sevanagala,LK8233,Sevanagala,1.0,14,same_code
+LK9103,Eheliyagoda,LK9103,Eheliyagoda,1.0,44,same_code
+LK9106,Kuruvita,LK9106,Kuruvita,1.0,39,same_code
+LK9109,Kiriella,LK9109,Kiriella,1.0,17,same_code
+LK9112,Ratnapura,LK9112,Ratnapura,1.0,53,same_code
+LK9115,Imbulpe,LK9115,Imbulpe,1.0,50,same_code
+LK9118,Balangoda,LK9118,Balangoda,1.0,41,same_code
+LK9119,Kaltota,LK9154,Kalthota,0.93,12,code_renumbered
+LK9121,Opanayake,LK9121,Opanayake,1.0,20,same_code
+LK9124,Pelmadulla,LK9124,Pelmadulla,1.0,37,same_code
+LK9127,Elapatha,LK9127,Elapatha,1.0,20,same_code
+LK9130,Ayagama,LK9130,Ayagama,1.0,21,same_code
+LK9133,Kalawana,LK9133,Kalawana,1.0,33,same_code
+LK9136,Nivithigala,LK9136,Nivithigala,1.0,24,same_code
+LK9139,Kahawatta,LK9139,Kahawattha,0.95,21,same_code
+LK9142,Godakawela,LK9142,Godakawela,1.0,44,same_code
+LK9145,Weligepola,LK9145,Weligepola,1.0,30,same_code
+LK9148,Embilipitiya,LK9148,Embilipitiya,1.0,40,same_code
+LK9151,Kolonna,LK9151,Kolonna,1.0,29,same_code
+LK9203,Rambukkana,LK9203,Rambukkana,1.0,89,same_code
+LK9206,Mawanella,LK9206,Mawanella,1.0,71,same_code
+LK9209,Aranayaka,LK9209,Aranayake,0.89,61,same_code
+LK9212,Kegalle,LK9212,Kegalle,1.0,61,same_code
+LK9215,Galigamuwa,LK9215,Galigamuwa,1.0,51,same_code
+LK9218,Warakapola,LK9218,Warakapola,1.0,78,same_code
+LK9221,Ruwanwella,LK9221,Ruwanwella,1.0,38,same_code
+LK9224,Bulathkohupitiya,LK9224,Bulathkohipitiya,0.94,27,same_code
+LK9227,Yatiyanthota,LK9227,Yatiyantota,0.96,32,same_code
+LK9230,Dehiovita,LK9230,Dehiowita,0.89,39,same_code
+LK9233,Deraniyagala,LK9233,Deraniyagala,1.0,26,same_code

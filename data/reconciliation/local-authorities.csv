@@ -1,0 +1,342 @@
+id,dcs_district_pcode,dcs_lg_code,district_id,name,type,name_variants,other_district_ids,merged_codes,n_gn,n_gn_shared
+LA_LK11_11,LK11,11,D_11,Colombo MC,MC,,,,55,0
+LA_LK11_12,LK11,12,D_11,Dehiwala-Mount Lavinia MC,MC,,,,28,0
+LA_LK11_13,LK11,13,D_11,Moratuwa MC,MC,,,,42,0
+LA_LK11_14,LK11,14,D_11,Sri Jayawardanapura Kotte MC,MC,,,,20,0
+LA_LK11_15,LK11,15,D_11,Kaduwela MC,MC,,,,57,0
+LA_LK11_21,LK11,21,D_11,Kolonnawa UC,UC,,,,13,0
+LA_LK11_22,LK11,22,D_11,Seethawakapura UC,UC,,,,14,0
+LA_LK11_23,LK11,23,D_11,Maharagama UC,UC,,,,41,0
+LA_LK11_24,LK11,24,D_11,Kesbewa UC,UC,,,,55,0
+LA_LK11_25,LK11,25,D_11,Boralesgamuwa UC,UC,,,,18,0
+LA_LK11_31,LK11,31,D_11,Homagama PS,PS,,,,91,0
+LA_LK11_33,LK11,33,D_11,Kotikawatta-Mullariyawa PS,PS,,,,33,0
+LA_LK11_34,LK11,34,D_11,Seethawaka PS,PS,,,,90,0
+LA_LK12_11,LK12,11,D_12,Negombo MC,MC,,,,39,0
+LA_LK12_12,LK12,12,D_12,Gampaha MC,MC,,,,33,0
+LA_LK12_22,LK12,22,D_12,Ja- Ela UC,UC,,,,10,0
+LA_LK12_23,LK12,23,D_12,Katunayaka - Seeduwa UC,UC,,,,16,1
+LA_LK12_24,LK12,24,D_12,Minuwangoda UC,UC,,,,6,0
+LA_LK12_25,LK12,25,D_12,Peliyagoda UC,UC,,,,7,0
+LA_LK12_26,LK12,26,D_12,Wattala - Mabola UC,UC,,,,6,0
+LA_LK12_31,LK12,31,D_12,Attanagalla PS,PS,,,,151,0
+LA_LK12_32,LK12,32,D_12,Biyagama PS,PS,,,,49,0
+LA_LK12_33,LK12,33,D_12,Divulapitiya PS,PS,,,,123,0
+LA_LK12_34,LK12,34,D_12,Dompe PS,PS,,,,133,0
+LA_LK12_35,LK12,35,D_12,Gampaha PS,PS,,,,68,0
+LA_LK12_36,LK12,36,D_12,Ja- Ela PS,PS,,,,47,0
+LA_LK12_37,LK12,37,D_12,Katana PS,PS,,,,64,1
+LA_LK12_38,LK12,38,D_12,Kelaniya PS,PS,,,,30,0
+LA_LK12_39,LK12,39,D_12,Mahara PS,PS,,,,92,0
+LA_LK12_40,LK12,40,D_12,Minuwangoda PS,PS,,,,115,0
+LA_LK12_41,LK12,41,D_12,Mirigama PS,PS,,,,149,0
+LA_LK12_42,LK12,42,D_12,Wattala PS,PS,,,,40,0
+LA_LK13_11,LK13,11,D_13,Kalutara MC,MC,,,,34,0
+LA_LK13_21,LK13,21,D_13,Beruwala UC,UC,,,,10,0
+LA_LK13_22,LK13,22,D_13,Horana UC,UC,,,,7,3
+LA_LK13_24,LK13,24,D_13,Panadura UC,UC,,,,19,5
+LA_LK13_31,LK13,31,D_13,Agalawatta PS,PS,,,,34,0
+LA_LK13_32,LK13,32,D_13,Bandaragama PS,PS,,,,59,0
+LA_LK13_33,LK13,33,D_13,Beruwala PS,PS,,,,72,0
+LA_LK13_34,LK13,34,D_13,Bulathsinhala PS,PS,,,,54,0
+LA_LK13_35,LK13,35,D_13,Dodangoda PS,PS,,,,45,0
+LA_LK13_36,LK13,36,D_13,Horana PS,PS,,,,88,3
+LA_LK13_37,LK13,37,D_13,Kalutara PS,PS,,,,53,0
+LA_LK13_38,LK13,38,D_13,Mathugama PS,PS,,,,57,0
+LA_LK13_39,LK13,39,D_13,Panadura PS,PS,,,,58,5
+LA_LK13_40,LK13,40,D_13,Walallavita PS,PS,,,,60,0
+LA_LK13_41,LK13,41,D_13,Madurawala PS,PS,,,,33,0
+LA_LK13_42,LK13,42,D_13,Palindanuwara PS,PS,,,,43,0
+LA_LK13_43,LK13,43,D_13,Millaniya PS,PS,,,,44,0
+LA_LK21_11,LK21,11,D_21,Kandy MC,MC,,,,45,5
+LA_LK21_21,LK21,21,D_21,Gampola UC,UC,,,,21,0
+LA_LK21_22,LK21,22,D_21,Kadugannawa UC,UC,,,,15,8
+LA_LK21_23,LK21,23,D_21,Nawalapitiya UC,UC,,,,7,3
+LA_LK21_24,LK21,24,D_21,Wattegama UC,UC,,,,8,8
+LA_LK21_31,LK21,31,D_21,Akurana PS,PS,,,,35,0
+LA_LK21_32,LK21,32,D_21,Ganga Ihala Korale PS,PS,,,,31,0
+LA_LK21_33,LK21,33,D_21,Harispattuwa PS,PS,,,,83,0
+LA_LK21_34,LK21,34,D_21,Kandy Four Graverts &Gangawata Korale PS,PS,,,,26,4
+LA_LK21_35,LK21,35,D_21,Kundasale PS,PS,,,,80,0
+LA_LK21_36,LK21,36,D_21,Medadumbara PS,PS,,,,93,0
+LA_LK21_37,LK21,37,D_21,Minipe PS,PS,,,,48,0
+LA_LK21_38,LK21,38,D_21,Panvila PS,PS,,,,14,0
+LA_LK21_39,LK21,39,D_21,Pasbage Korale PS,PS,,,,25,3
+LA_LK21_40,LK21,40,D_21,Pathadumbara PS,PS,,,,51,9
+LA_LK21_41,LK21,41,D_21,Pathahewaheta PS,PS,,,,102,0
+LA_LK21_42,LK21,42,D_21,Pujapitiya PS,PS,,,,67,0
+LA_LK21_43,LK21,43,D_21,Thumpane PS,PS,,,,124,0
+LA_LK21_44,LK21,44,D_21,Udadumbara PS,PS,,,,63,0
+LA_LK21_45,LK21,45,D_21,Udapalatha PS,PS,,,,61,0
+LA_LK21_46,LK21,46,D_21,Udunuwara PS,PS,,,,124,0
+LA_LK21_47,LK21,47,D_21,Yatinuwara PS,PS,,,,88,8
+LA_LK22_11,LK22,11,D_22,Matale MC,MC,,,,23,9
+LA_LK22_12,LK22,12,D_22,Dambulla MC,MC,,,,13,0
+LA_LK22_31,LK22,31,D_22,Ambanganga Korale PS,PS,,,,20,0
+LA_LK22_32,LK22,32,D_22,Dambulla PS,PS,,,,46,0
+LA_LK22_33,LK22,33,D_22,Galewela PS,PS,,,,59,0
+LA_LK22_34,LK22,34,D_22,Laggala-Pallegama PS,PS,,,,31,0
+LA_LK22_35,LK22,35,D_22,Matale PS,PS,,,,38,7
+LA_LK22_36,LK22,36,D_22,Naula PS,PS,,,,47,0
+LA_LK22_37,LK22,37,D_22,Pallepola PS,PS,,,,44,0
+LA_LK22_38,LK22,38,D_22,Rattota PS,PS,,,,54,0
+LA_LK22_39,LK22,39,D_22,Ukuwela PS,PS,,,,73,2
+LA_LK22_40,LK22,40,D_22,Wilgamuwa PS,PS,,,,37,0
+LA_LK22_41,LK22,41,D_22,Yatawatta PS,PS,,,,56,0
+LA_LK23_11,LK23,11,D_23,Nuwara Eliya MC,MC,,,,14,11
+LA_LK23_21,LK23,21,D_23,Hatton - Dickoya UC,UC,,,,6,6
+LA_LK23_22,LK23,22,D_23,Thalawakale-Lindula UC,UC,,,,6,6
+LA_LK23_31,LK23,31,D_23,Ambagamuwa PS,PS,,,,41,4
+LA_LK23_32,LK23,32,D_23,Hanguranketha PS,PS,,,,131,0
+LA_LK23_33,LK23,33,D_23,Kothmale PS,PS,,,,96,0
+LA_LK23_34,LK23,34,D_23,Nuwara Eliya PS,PS,,,,34,11
+LA_LK23_35,LK23,35,D_23,Walapane PS,PS,,,,125,0
+LA_LK23_36,LK23,36,D_23,Maskeliya PS,PS,,,,11,0
+LA_LK23_37,LK23,37,D_23,Noorwood PS,PS,,,,17,5
+LA_LK23_38,LK23,38,D_23,Agarapathana PS,PS,,,,18,0
+LA_LK23_39,LK23,39,D_23,Kotagala PS,PS,,,,17,6
+LA_LK31_11,LK31,11,D_31,Galle MC,MC,,,,43,0
+LA_LK31_21,LK31,21,D_31,Ambalangoda UC,UC,,,,13,0
+LA_LK31_22,LK31,22,D_31,Hikkaduwa UC,UC,,,,27,0
+LA_LK31_31,LK31,31,D_31,Akmeemana PS,PS,,,,63,0
+LA_LK31_32,LK31,32,D_31,Ambalangoda PS,PS,,,,42,0
+LA_LK31_33,LK31,33,D_31,Baddegama PS,PS,,,,70,0
+LA_LK31_34,LK31,34,D_31,Balapitiya PS,PS,,,,51,0
+LA_LK31_35,LK31,35,D_31,Benthota PS,PS,,,,51,0
+LA_LK31_36,LK31,36,D_31,Bope-Poddala PS,PS,Bope_Poddala PS,,,51,0
+LA_LK31_37,LK31,37,D_31,Elpitiya PS,PS,,,,51,0
+LA_LK31_38,LK31,38,D_31,Habaraduwa PS,PS,,,,59,0
+LA_LK31_39,LK31,39,D_31,Rajgama PS,PS,,,,70,0
+LA_LK31_40,LK31,40,D_31,Karandeniya PS,PS,,,,40,0
+LA_LK31_41,LK31,41,D_31,Nagoda PS,PS,,,,53,0
+LA_LK31_42,LK31,42,D_31,Neluwa PS,PS,,,,34,0
+LA_LK31_43,LK31,43,D_31,Niyagama PS,PS,,,,34,0
+LA_LK31_44,LK31,44,D_31,Thawalama PS,PS,,,,36,0
+LA_LK31_45,LK31,45,D_31,Yakkalamulla PS,PS,,,,44,0
+LA_LK31_46,LK31,46,D_31,Imaduwa PS,PS,,,,43,0
+LA_LK31_47,LK31,47,D_31,Welivitiya_Divithura PS,PS,,,,20,0
+LA_LK32_11,LK32,11,D_32,Matara MC,MC,,,,41,5
+LA_LK32_21,LK32,21,D_32,Weligama UC,UC,,,,13,0
+LA_LK32_31,LK32,31,D_32,Akuressa PS,PS,,,,46,0
+LA_LK32_32,LK32,32,D_32,Devinuwara PS,PS,,,,41,0
+LA_LK32_33,LK32,33,D_32,Dickwella PS,PS,,,,48,0
+LA_LK32_34,LK32,34,D_32,Hakmana PS,PS,,,,34,0
+LA_LK32_35,LK32,35,D_32,Kamburupitiya PS,PS,,,,39,0
+LA_LK32_36,LK32,36,D_32,Kotapola PS,PS,,,,37,0
+LA_LK32_37,LK32,37,D_32,Malimbada PS,PS,,,,29,0
+LA_LK32_38,LK32,38,D_32,Matara PS,PS,,,,30,5
+LA_LK32_39,LK32,39,D_32,Mulatiyana PS,PS,,,,48,0
+LA_LK32_40,LK32,40,D_32,Pasgoda PS,PS,,,,43,0
+LA_LK32_41,LK32,41,D_32,Thihagoda PS,PS,,,,40,0
+LA_LK32_42,LK32,42,D_32,Weligama PS,PS,,,,73,0
+LA_LK32_43,LK32,43,D_32,Pitadeddara PS,PS,,,,40,0
+LA_LK32_44,LK32,44,D_32,Athuraliya PS,PS,,,,28,0
+LA_LK32_45,LK32,45,D_32,Kirinda Puhulwella PS,PS,,,,25,0
+LA_LK33_11,LK33,11,D_33,Hambantota MC,MC,,,,7,0
+LA_LK33_21,LK33,21,D_33,Tangalle UC,UC,,,,6,0
+LA_LK33_31,LK33,31,D_33,Ambalantota PS,PS,,,,55,0
+LA_LK33_32,LK33,32,D_33,Angunakolapelessa PS,PS,,,,51,0
+LA_LK33_33,LK33,33,D_33,Beliatta PS,PS,,,,71,0
+LA_LK33_34,LK33,34,D_33,Hambantota PS,PS,,,,23,0
+LA_LK33_35,LK33,35,D_33,Katuwana PS,PS,,,,84,0
+LA_LK33_36,LK33,36,D_33,Lunugamvehera PS,PS,,,,36,0
+LA_LK33_37,LK33,37,D_33,Tangalle PS,PS,,,,66,0
+LA_LK33_38,LK33,38,D_33,Thissamaharama PS,PS,,,,44,0
+LA_LK33_39,LK33,39,D_33,Weeraketiya PS,PS,,,,112,0
+LA_LK33_40,LK33,40,D_33,Sooriyawewa PS,PS,,,,21,0
+LA_LK41_11,LK41,11,D_41,Jaffna MC,MC,,,,48,4
+LA_LK41_21,LK41,21,D_41,Chavakachcheri UC,UC,,,,11,1
+LA_LK41_22,LK41,22,D_41,Point Pedro UC,UC,,,,7,1
+LA_LK41_23,LK41,23,D_41,Valvettiturai UC,UC,,,,12,3
+LA_LK41_31,LK41,31,D_41,Chavakachcheri PS,PS,,,,50,1
+LA_LK41_32,LK41,32,D_41,Delft PS,PS,,,,6,0
+LA_LK41_33,LK41,33,D_41,Kayts PS,PS,,,,15,0
+LA_LK41_34,LK41,34,D_41,Nallur PS,PS,,,,24,4
+LA_LK41_35,LK41,35,D_41,Point Pedro PS,PS,,,,38,3
+LA_LK41_36,LK41,36,D_41,Vadamaradchi South West PS,PS,,,,35,1
+LA_LK41_37,LK41,37,D_41,Valikamam East PS,PS,,,,31,0
+LA_LK41_38,LK41,38,D_41,Valikamam North PS,PS,,,,45,0
+LA_LK41_39,LK41,39,D_41,Valikamam South PS,PS,,,,30,0
+LA_LK41_40,LK41,40,D_41,Valikamam South West PS,PS,,,,28,0
+LA_LK41_41,LK41,41,D_41,Valikamam West PS,PS,,,,25,0
+LA_LK41_42,LK41,42,D_41,Velanai PS,PS,,,,30,0
+LA_LK41_43,LK41,43,D_41,Karainagar PS,PS,,,,9,0
+LA_LK42_21,LK42,21,D_42,Mannar UC,UC,,,,15,0
+LA_LK42_31,LK42,31,D_42,Mannar PS,PS,,,,34,0
+LA_LK42_32,LK42,32,D_42,Manthai West PS,PS,,,,47,0
+LA_LK42_33,LK42,33,D_42,Musali PS,PS,,,,20,0
+LA_LK42_34,LK42,34,D_42,Nanattan PS,PS,,,,37,0
+LA_LK43_11,LK43,11,D_43,Vavuniya MC,MC,,,,11,8
+LA_LK43_31,LK43,31,D_43,Vavuniya North PS,PS,,D_44,LA_LK44_31,25,0
+LA_LK43_32,LK43,32,D_43,Vavuniya South (Sinhala) PS,PS,,,,20,0
+LA_LK43_33,LK43,33,D_43,Vavuniya South (Tamil) PS,PS,,,,39,8
+LA_LK43_34,LK43,34,D_43,Vengalacheddikulam PS,PS,,,,20,0
+LA_LK44_41,LK44,41,D_44,Manthai East PS,PS,,,,15,0
+LA_LK44_42,LK44,42,D_44,Maritimepattu PS,PS,,,,50,0
+LA_LK44_43,LK44,43,D_44,Puthukudiyiruppu PS,PS,,,,46,0
+LA_LK44_44,LK44,44,D_44,Thunukkai PS,PS,,,,20,0
+LA_LK45_31,LK45,31,D_45,Karachchi PS,PS,,,,58,0
+LA_LK45_32,LK45,32,D_45,Pachchillaipalli PS,PS,,,,18,0
+LA_LK45_33,LK45,33,D_45,Poonakari PS,PS,,,,19,0
+LA_LK51_11,LK51,11,D_51,Batticaloa MC,MC,,,,48,0
+LA_LK51_21,LK51,21,D_51,Kattankudy UC,UC,,,,18,0
+LA_LK51_22,LK51,22,D_51,Eravur UC,UC,,,,15,0
+LA_LK51_31,LK51,31,D_51,Eravur Pattu PS,PS,,,,39,0
+LA_LK51_34,LK51,34,D_51,Koralai Pattu PS,PS,,,,32,0
+LA_LK51_35,LK51,35,D_51,Koralai Pattu North PS,PS,,,,17,0
+LA_LK51_36,LK51,36,D_51,Koralai Pattu West PS,PS,,,,14,0
+LA_LK51_37,LK51,37,D_51,Manmunaipattu PS,PS,,,,27,0
+LA_LK51_38,LK51,38,D_51,Manmunai South & Eruvil Pattu PS,PS,,,,45,0
+LA_LK51_39,LK51,39,D_51,Manmunai South-West PS,PS,,,,24,0
+LA_LK51_40,LK51,40,D_51,Manmunai West (Vavunativu) PS,PS,,,,24,0
+LA_LK51_41,LK51,41,D_51,Porativepattu PS,PS,,,,43,0
+LA_LK52_11,LK52,11,D_52,Kalmunai MC,MC,,,,75,0
+LA_LK52_12,LK52,12,D_52,Akkaraipattu MC,MC,,,,23,0
+LA_LK52_21,LK52,21,D_52,Ampara UC,UC,,,,10,4
+LA_LK52_31,LK52,31,D_52,Addalachchanai PS,PS,,,,32,0
+LA_LK52_32,LK52,32,D_52,Alayadiwembu PS,PS,,,,22,0
+LA_LK52_33,LK52,33,D_52,Damana PS,PS,,,,31,0
+LA_LK52_34,LK52,34,D_52,Dehiattakandiya PS,PS,,,,13,0
+LA_LK52_36,LK52,36,D_52,Akkaraipattu PS,PS,,,,5,0
+LA_LK52_37,LK52,37,D_52,Lahugala PS,PS,,,,12,0
+LA_LK52_38,LK52,38,D_52,Mahaoya PS,PS,,,,17,0
+LA_LK52_39,LK52,39,D_52,Namaloya PS,PS,,,,18,4
+LA_LK52_40,LK52,40,D_52,Ninthavur PS,PS,,,,25,0
+LA_LK52_41,LK52,41,D_52,Padiyathalawa PS,PS,,,,20,0
+LA_LK52_42,LK52,42,D_52,Pothuvil PS,PS,,,,27,0
+LA_LK52_43,LK52,43,D_52,Sammanthurai PS,PS,,,,51,0
+LA_LK52_44,LK52,44,D_52,Thirukkovili PS,PS,,,,22,0
+LA_LK52_45,LK52,45,D_52,Uhana PS,PS,,,,55,0
+LA_LK52_46,LK52,46,D_52,Karathivu PS,PS,,,,17,0
+LA_LK52_47,LK52,47,D_52,Navithanveli PS,PS,,,,20,0
+LA_LK52_48,LK52,48,D_52,Irakkamam PS,PS,,,,12,0
+LA_LK53_11,LK53,11,D_53,Trincomalee MC,MC,,,,20,0
+LA_LK53_22,LK53,22,D_53,Kinniya UC,UC,,,,17,0
+LA_LK53_31,LK53,31,D_53,Gomarankadawala PS,PS,,,,10,0
+LA_LK53_32,LK53,32,D_53,Kanthale PS,PS,,,,23,0
+LA_LK53_33,LK53,33,D_53,Kinniya PS,PS,,,,14,0
+LA_LK53_34,LK53,34,D_53,Kuchchaveli PS,PS,,,,24,0
+LA_LK53_35,LK53,35,D_53,Morawewa PS,PS,,,,10,0
+LA_LK53_36,LK53,36,D_53,Muttur PS,PS,,,,42,0
+LA_LK53_37,LK53,37,D_53,Padavi Sri Pura PS,PS,,,,10,0
+LA_LK53_38,LK53,38,D_53,Seruvila PS,PS,,,,16,0
+LA_LK53_39,LK53,39,D_53,Thambalagamuwa PS,PS,,,,12,0
+LA_LK53_40,LK53,40,D_53,Trincomalee Town and Four Gravets PS,PS,,,,22,0
+LA_LK53_41,LK53,41,D_53,Verugal PS,PS,,,,10,0
+LA_LK61_11,LK61,11,D_61,Kurunegala MC,MC,,,,12,0
+LA_LK61_21,LK61,21,D_61,Kuliyapitiya UC,UC,,,,3,1
+LA_LK61_31,LK61,31,D_61,Alawwa PS,PS,,,,66,0
+LA_LK61_32,LK61,32,D_61,Bingiriya PS,PS,,,,52,0
+LA_LK61_33,LK61,33,D_61,Galgamuwa PS,PS,,,,97,0
+LA_LK61_34,LK61,34,D_61,Giribawa PS,PS,,,,35,0
+LA_LK61_35,LK61,35,D_61,Ibbagamuwa PS,PS,,,,116,0
+LA_LK61_36,LK61,36,D_61,Kobeigane PS,PS,,,,35,0
+LA_LK61_37,LK61,37,D_61,Kuliyapitiya PS,PS,,,,111,1
+LA_LK61_38,LK61,38,D_61,Kurunegala PS,PS,,,,120,0
+LA_LK61_39,LK61,39,D_61,Maho PS,PS,,,,96,0
+LA_LK61_40,LK61,40,D_61,Mawathagama PS,PS,,,,71,0
+LA_LK61_41,LK61,41,D_61,Nikaweratiya PS,PS,,,,101,0
+LA_LK61_42,LK61,42,D_61,Panduwasnuwara PS,PS,,,,103,0
+LA_LK61_43,LK61,43,D_61,Pannala PS,PS,,,,87,0
+LA_LK61_44,LK61,44,D_61,Polgahawela PS,PS,,,,122,0
+LA_LK61_45,LK61,45,D_61,Polpithigama PS,PS,,,,82,0
+LA_LK61_46,LK61,46,D_61,Rideegama PS,PS,,,,113,0
+LA_LK61_47,LK61,47,D_61,Wariyapola PS,PS,,,,92,0
+LA_LK61_48,LK61,48,D_61,Udubaddawa PS,PS,,,,43,0
+LA_LK61_49,LK61,49,D_61,Narammala PS,PS,,,,54,0
+LA_LK62_11,LK62,11,D_62,Puttalam MC,MC,,,,9,0
+LA_LK62_21,LK62,21,D_62,Chilaw UC,UC,,,,13,2
+LA_LK62_31,LK62,31,D_62,Anamaduwa PS,PS,,,,74,0
+LA_LK62_32,LK62,32,D_62,Arachchikattuwa PS,PS,,,,43,0
+LA_LK62_33,LK62,33,D_62,Chilaw PS,PS,,,,87,2
+LA_LK62_34,LK62,34,D_62,Kalpitiya PS,PS,,,,47,0
+LA_LK62_35,LK62,35,D_62,Karuwalagaswewa PS,PS,,,,26,0
+LA_LK62_36,LK62,36,D_62,Nattandiya PS,PS,,,,94,0
+LA_LK62_37,LK62,37,D_62,Nawagattegama PS,PS,,,,19,0
+LA_LK62_38,LK62,38,D_62,Puttalam PS,PS,,,,22,0
+LA_LK62_39,LK62,39,D_62,Vanathawilluwa PS,PS,,,,17,0
+LA_LK62_40,LK62,40,D_62,Wennappuwa PS,PS,,,,99,0
+LA_LK71_11,LK71,11,D_71,Anuradhapura MC,MC,,,,27,12
+LA_LK71_31,LK71,31,D_71,Galenbindunuwewa PS,PS,,,,41,0
+LA_LK71_32,LK71,32,D_71,Galnewa PS,PS,,,,36,0
+LA_LK71_33,LK71,33,D_71,Horowpothana PS,PS,,,,38,0
+LA_LK71_34,LK71,34,D_71,Ipalogama PS,PS,,,,32,0
+LA_LK71_35,LK71,35,D_71,Kahatagasdigiliya PS,PS,,,,40,0
+LA_LK71_36,LK71,36,D_71,Kebithigollewa PS,PS,,,,26,0
+LA_LK71_37,LK71,37,D_71,Kekirawa PS,PS,,,,69,0
+LA_LK71_38,LK71,38,D_71,Medawachchiya PS,PS,,,,37,0
+LA_LK71_39,LK71,39,D_71,Mihinthale PS,PS,,,,25,2
+LA_LK71_40,LK71,40,D_71,Nochchiyagama PS,PS,,,,36,0
+LA_LK71_41,LK71,41,D_71,Nuwaragam Palatha Central PS,PS,,,,51,3
+LA_LK71_42,LK71,42,D_71,Nuwaragam Palatha East PS,PS,,,,36,7
+LA_LK71_43,LK71,43,D_71,Padaviya PS,PS,,,,15,0
+LA_LK71_44,LK71,44,D_71,Palagala PS,PS,,,,35,0
+LA_LK71_45,LK71,45,D_71,Rajanganaya PS,PS,,,,21,0
+LA_LK71_46,LK71,46,D_71,Rambewa PS,PS,,,,38,0
+LA_LK71_47,LK71,47,D_71,Thalawa PS,PS,,,,59,0
+LA_LK71_48,LK71,48,D_71,Thirappane PS,PS,,,,44,0
+LA_LK72_11,LK72,11,D_72,Polonnaruwa MC,MC,,,,18,0
+LA_LK72_31,LK72,31,D_72,Dimbulagala PS,PS,,,,56,0
+LA_LK72_32,LK72,32,D_72,Elahera PS,PS,,,,28,0
+LA_LK72_33,LK72,33,D_72,Hingurakgoda PS,PS,,,,53,0
+LA_LK72_34,LK72,34,D_72,Lankapura PS,PS,,,,28,0
+LA_LK72_35,LK72,35,D_72,Medirigiriya PS,PS,,,,45,0
+LA_LK72_37,LK72,37,D_72,Welikanda PS,PS,,,,30,0
+LA_LK72_38,LK72,38,D_72,Polonnaruwa PS,PS,,,,37,0
+LA_LK81_11,LK81,11,D_81,Badulla MC,MC,,,,13,0
+LA_LK81_12,LK81,12,D_81,Bandarawela MC,MC,,,,15,8
+LA_LK81_22,LK81,22,D_81,Haputale UC,UC,,,,3,3
+LA_LK81_31,LK81,31,D_81,Badulla PS,PS,,,,16,0
+LA_LK81_32,LK81,32,D_81,Bandarawela PS,PS,,,,28,7
+LA_LK81_33,LK81,33,D_81,Ella PS,PS,,,,32,1
+LA_LK81_34,LK81,34,D_81,Haldummulla PS,PS,,,,39,0
+LA_LK81_35,LK81,35,D_81,Hali-Ela PS,PS,,,,57,0
+LA_LK81_36,LK81,36,D_81,Haputale PS,PS,,,,26,3
+LA_LK81_37,LK81,37,D_81,Kandaketiya PS,PS,,,,26,0
+LA_LK81_38,LK81,38,D_81,Mahiyanganaya PS,PS,,,,35,0
+LA_LK81_39,LK81,39,D_81,Meegahaivula PS,PS,,,,20,0
+LA_LK81_40,LK81,40,D_81,Passara PS,PS,,,,41,0
+LA_LK81_41,LK81,41,D_81,Rideemaliyadda PS,PS,,,,42,0
+LA_LK81_42,LK81,42,D_81,Soranathota PS,PS,,,,25,0
+LA_LK81_43,LK81,43,D_81,Uva Paranagama PS,PS,,,,68,0
+LA_LK81_44,LK81,44,D_81,Welimada PS,PS,,,,64,0
+LA_LK81_45,LK81,45,D_81,Lunugala PS,PS,,,,28,0
+LA_LK82_31,LK82,31,D_82,Badalkumbura PS,PS,,,,41,0
+LA_LK82_32,LK82,32,D_82,Bibila PS,PS,,,,40,0
+LA_LK82_33,LK82,33,D_82,Buttala PS,PS,,,,29,0
+LA_LK82_34,LK82,34,D_82,Katharagama PS,PS,,,,5,0
+LA_LK82_35,LK82,35,D_82,Madulla PS,PS,,,,38,0
+LA_LK82_36,LK82,36,D_82,Medagama PS,PS,,,,35,0
+LA_LK82_37,LK82,37,D_82,Moneragala PS,PS,,,,26,0
+LA_LK82_38,LK82,38,D_82,Siyambalanduwa PS,PS,,,,48,0
+LA_LK82_39,LK82,39,D_82,Thanamalvila PS,PS,,,,28,0
+LA_LK82_40,LK82,40,D_82,Wellawaya PS,PS,,,,29,0
+LA_LK91_11,LK91,11,D_91,Ratnapura MC,MC,,,,19,6
+LA_LK91_21,LK91,21,D_91,Balangoda UC,UC,,,,11,10
+LA_LK91_22,LK91,22,D_91,Embilipitiya UC,UC,,,,9,0
+LA_LK91_32,LK91,32,D_91,Ayagama PS,PS,,,,21,0
+LA_LK91_33,LK91,33,D_91,Balangoda PS,PS,,,,52,9
+LA_LK91_34,LK91,34,D_91,Eheliyagoda PS,PS,,,,44,0
+LA_LK91_35,LK91,35,D_91,Embilipitiya PS,PS,,,,31,0
+LA_LK91_36,LK91,36,D_91,Imbulpe PS,PS,,,,50,1
+LA_LK91_37,LK91,37,D_91,Kalawana PS,PS,,,,33,0
+LA_LK91_38,LK91,38,D_91,Kolonna PS,PS,,,,29,0
+LA_LK91_39,LK91,39,D_91,Kuruvita PS,PS,,,,56,0
+LA_LK91_40,LK91,40,D_91,Nivithigala PS,PS,,,,44,0
+LA_LK91_41,LK91,41,D_91,Pelmadulla PS,PS,,,,37,1
+LA_LK91_42,LK91,42,D_91,Ratnapura PS,PS,,,,40,5
+LA_LK91_43,LK91,43,D_91,Weligepola PS,PS,,,,50,0
+LA_LK91_44,LK91,44,D_91,Godakawela PS,PS,,,,44,0
+LA_LK91_45,LK91,45,D_91,Kahawatta PS,PS,,,,21,0
+LA_LK92_11,LK92,11,D_92,Kegalle MC,MC,,,,4,0
+LA_LK92_31,LK92,31,D_92,Aranayaka PS,PS,,,,61,0
+LA_LK92_32,LK92,32,D_92,Dehiovita PS,PS,,,,39,0
+LA_LK92_33,LK92,33,D_92,Deraniyagala PS,PS,,,,26,0
+LA_LK92_34,LK92,34,D_92,Galigamuwa PS,PS,,,,51,0
+LA_LK92_35,LK92,35,D_92,Kegalle PS,PS,,,,57,0
+LA_LK92_36,LK92,36,D_92,Mawanella PS,PS,,,,71,0
+LA_LK92_37,LK92,37,D_92,Rambukkana PS,PS,,,,89,0
+LA_LK92_38,LK92,38,D_92,Ruwanwella PS,PS,,,,38,0
+LA_LK92_39,LK92,39,D_92,Warakapola PS,PS,,,,78,0
+LA_LK92_40,LK92,40,D_92,Yatiyanthota PS,PS,,,,32,0
+LA_LK92_41,LK92,41,D_92,Bulathkohupitiya PS,PS,,,,27,0

@@ -34,6 +34,38 @@ const provinces = getProvinces(); // 9 provinces
 const districts = getDistricts(); // 25 districts
 ```
 
+### Local authorities (councils)
+
+Each GN division carries the council or councils it belongs to, from the
+Department of Census and Statistics GN list as at 19 March 2024. A GN that DCS
+assigns to two councils keeps both.
+
+```typescript
+import {
+  getLocalAuthorities,
+  getLocalAuthoritiesByGNDivision,
+  getGNDivisionsByLocalAuthority,
+  getGNDivisionByDcsCode,
+} from '@intuitui-labs/lk-edu-geo';
+
+getLocalAuthorities();               // 341 councils (29 MC, 36 UC, 276 PS)
+getLocalAuthorities('D_11');         // councils in Colombo district
+getLocalAuthoritiesByGNDivision('GN_LK1206200'); // a GN shared by two councils
+getGNDivisionByDcsCode('LK2302005'); // DCS codes differ from p_code where DS divisions were renumbered
+```
+
+`gnDivisions[].dcs_match` says how each GN relates to the DCS list. See
+[docs/dcs-2024-reconciliation.md](docs/dcs-2024-reconciliation.md) for the
+differences between the two lists, and [boundaries/](boundaries/README.md) for
+boundary layers (kept in the repository, not in the npm package).
+
+### Data sources
+
+- GN divisions and their codes: OCHA COD-AB Sri Lanka, Survey Department of Sri
+  Lanka (CC BY-IGO).
+- Council links, DCS codes and GN numbers: Department of Census and Statistics,
+  *GN Division list with Local Authority* (MRCB-2024), as at 19 March 2024.
+
 ---
 
 ## 🛠️ Development & Quality Gates
