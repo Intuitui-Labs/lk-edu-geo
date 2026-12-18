@@ -1,11 +1,13 @@
 import dataRaw from './data/lk-edu-data.json' with { type: 'json' };
 
 import type {
+  DcsMatch,
   District,
   Division,
   DSDivision,
   GNDivision,
   LKEduData,
+  LocalAuthority,
   PostalUnit,
   Province,
   School,
@@ -13,11 +15,13 @@ import type {
 } from './types.js';
 
 export type {
+  DcsMatch,
   District,
   Division,
   DSDivision,
   GNDivision,
   LKEduData,
+  LocalAuthority,
   PostalUnit,
   Province,
   School,
@@ -112,6 +116,41 @@ export const getDSDivisions = (districtId?: string) =>
 export const getAllGNDivisions = () => data.gnDivisions;
 export const getGNDivisions = (dsId?: string) =>
   dsId ? data.gnDivisions.filter((gn) => gn.ds_division_id === dsId) : data.gnDivisions;
+
+/**
+ * LOCAL AUTHORITY (COUNCIL) QUERIES
+ * Source: DCS GN Division list with Local Authority, as at 19 March 2024.
+ */
+
+const LA_BY_ID = new Map(data.localAuthorities.map((la) => [la.id, la]));
+
+export const getLocalAuthorities = (districtId?: string): LocalAuthority[] =>
+  districtId
+    ? data.localAuthorities.filter(
+        (la) => la.district_id === districtId || la.other_district_ids?.includes(districtId),
+      )
+    : data.localAuthorities;
+
+export const getLocalAuthorityById = (id: string): LocalAuthority | undefined => LA_BY_ID.get(id);
+
+/** All councils covering a GN; more than one means the GN is shared between councils. */
+export const getLocalAuthoritiesByGNDivision = (gnId: string): LocalAuthority[] => {
+  const gn = data.gnDivisions.find((g) => g.id === gnId);
+  return (gn?.local_authority_ids ?? [])
+    .map((id) => LA_BY_ID.get(id))
+    .filter((la): la is LocalAuthority => la !== undefined);
+};
+
+/** GNs in a council's area, including GNs it shares with another council. */
+export const getGNDivisionsByLocalAuthority = (laId: string): GNDivision[] =>
+  data.gnDivisions.filter((gn) => gn.local_authority_ids?.includes(laId));
+
+/**
+ * Look a GN up by its DCS (2024) code. Do not use `p_code` for DCS codes: 56 codes name a
+ * different GN in the two lists.
+ */
+export const getGNDivisionByDcsCode = (dcsCode: string): GNDivision | undefined =>
+  data.gnDivisions.find((gn) => gn.dcs_code === dcsCode);
 
 /**
  * POSTAL QUERIES
@@ -304,6 +343,7 @@ export const searchGNDivisions = (query: string, options?: SearchOptions): GNDiv
         (gn.name?.toLowerCase() || '').includes(normQuery) ||
         (gn.name_si || '').includes(normQuery) ||
         (gn.name_ta || '').includes(normQuery) ||
+        (gn.name_dcs?.toLowerCase() || '').includes(normQuery) ||
         (gn.p_code || '').includes(normQuery)
       );
     })
